@@ -15,7 +15,7 @@ jobs:
     name: Call bump clean go mod workflow
     permissions:
       contents: read # The contents: read is not necessary for a public repository but it is necessary for the reusable workflow, which has it as a requirement.
-    uses: andrew-field/reusable-workflows/.github/workflows/bump-clean-go-mod.yml@ec01f16b8eeec72a7238578370008282fcb32ca0 # v1.5.27
+    uses: andrew-field/reusable-workflows/.github/workflows/bump-clean-go-mod.yml@ba25a6978d4f91c0ba197fe11576b0661dc1ce7c # v1.5.29
 
     # Needs to inherit more than the GITHUB_TOKEN to trigger GitHub Actions CI checks. APP_CLIENT_ID and APP_PRIVATE_KEY (for the GitHub app) need to be added as a secret.
     secrets:
