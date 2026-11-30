@@ -21,6 +21,6 @@ jobs:
       issues: write
       pull-requests: write
       statuses: write
-    uses: andrew-field/reusable-workflows/.github/workflows/super-linter.yml@ec01f16b8eeec72a7238578370008282fcb32ca0 # v1.5.27
+    uses: andrew-field/reusable-workflows/.github/workflows/super-linter.yml@ba25a6978d4f91c0ba197fe11576b0661dc1ce7c # v1.5.29
     with:
       regex_exclude: p022_names.txt # Exclude this text file because there are no spelling mistakes.
